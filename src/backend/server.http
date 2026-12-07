@@ -1,0 +1,12 @@
+### Criar usuario
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Kelven silva",
+    "idade": 33,
+    "email": "kelvenrsilva@hotmail.com"
+}
+
+### Listar usuarios
+GET http://localhost:3000/usuarios
